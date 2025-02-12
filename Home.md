@@ -1,3 +1,3 @@
 Content
 
-* [Installation](https://github.com/catcraft/DeSharpify/wiki/Install)
+* [Installation](https://github.com/catcraft/DeSharpify/wiki/Installation)
