@@ -1,4 +1,4 @@
-# Installation
+# Firefox
 ## Firefox (Manual Install)
 *     Clone or download this repository.
 *     Open Firefox and navigate to about:debugging.
