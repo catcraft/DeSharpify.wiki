@@ -1,1 +1,3 @@
-Welcome to the DeSharpify wiki!
+Content
+
+* [Installation](https://github.com/catcraft/DeSharpify/wiki/Install)
